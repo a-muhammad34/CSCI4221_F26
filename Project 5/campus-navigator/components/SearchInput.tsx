@@ -1,0 +1,3 @@
+import Ionicons from '@expo/vector-icons/Ionicons'; import { StyleSheet, TextInput, View } from 'react-native'; import { Colors } from '@/constants/theme';
+export function SearchInput({value,onChangeText,placeholder}:{value:string;onChangeText:(v:string)=>void;placeholder:string}){return <View style={s.box}><Ionicons name="search" size={20} color={Colors.blue}/><TextInput value={value} onChangeText={onChangeText} placeholder={placeholder} placeholderTextColor="#9299A8" style={s.input} autoCapitalize="none" clearButtonMode="while-editing"/></View>};
+const s=StyleSheet.create({box:{height:48,borderRadius:14,backgroundColor:'white',paddingHorizontal:14,flexDirection:'row',alignItems:'center',gap:10},input:{flex:1,fontSize:15,color:Colors.navy}});
